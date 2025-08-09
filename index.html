@@ -1,0 +1,10 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>QBO Redirect</title>
+<script>
+  (function () {
+    var qs = window.location.search || '';
+    // send the user’s browser to your local bootstrap listener
+    window.location.replace('http://localhost:8000/callback' + qs);
+  })();
+</script>
